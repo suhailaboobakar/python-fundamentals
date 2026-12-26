@@ -1,13 +1,13 @@
 def count_frequencies(numbers):
-    dict = {}
+    frequencies = {}
     for num in numbers:
-        if num in dict:
-            dict[num] += 1
+        if num in frequencies:
+            frequencies[num] += 1
         else:
-            dict[num] = 1
+            frequencies[num] = 1
 
-    return dict
+    return frequencies
 
-numbers = [2,5,2,7,2]
+numbers = [2,5,2,7,2, 3, 4, 4 , 3]
 
 print(count_frequencies(numbers))
