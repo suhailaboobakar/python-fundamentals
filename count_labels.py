@@ -16,7 +16,7 @@ try:
         content = file.read()
         labels_list = content.splitlines()
         print(count_labels(labels_list))
-except:
+except FileNotFoundError:
     print("File not found.")
 
 
