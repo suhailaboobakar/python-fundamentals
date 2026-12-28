@@ -11,6 +11,10 @@ def count_labels(labels):
 
     return frequency
 
-labels = ["Anatomy" , "anatomy", "Microbiology " , "microbiology" , " "]
+with open("departments.txt", "r", encoding="utf-8") as file:
+    content = file.read()
 
-print(count_labels(labels))
+labels_list = content.splitlines()
+
+print(count_labels(labels_list))
+
