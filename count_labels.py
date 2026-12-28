@@ -11,10 +11,13 @@ def count_labels(labels):
 
     return frequency
 
-with open("departments.txt", "r", encoding="utf-8") as file:
-    content = file.read()
+try: 
+    with open("departments.txt", "r", encoding="utf-8") as file:
+        content = file.read()
+        labels_list = content.splitlines()
+        print(count_labels(labels_list))
+except:
+    print("File not found.")
 
-labels_list = content.splitlines()
 
-print(count_labels(labels_list))
 
