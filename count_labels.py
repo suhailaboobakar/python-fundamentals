@@ -11,13 +11,16 @@ def count_labels(labels):
 
     return frequency
 
-try: 
-    with open("departments.txt", "r", encoding="utf-8") as file:
-        content = file.read()
+if __name__ == "__main__":
+    try: 
+        with open("missing.txt", "r", encoding="utf-8") as file:
+            content = file.read()
         labels_list = content.splitlines()
         print(count_labels(labels_list))
-except FileNotFoundError:
-    print("File not found.")
+    except FileNotFoundError:
+        print("File not found.")
+
+
 
 
 
