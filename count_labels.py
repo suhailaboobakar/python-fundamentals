@@ -13,7 +13,7 @@ def count_labels(labels):
 
 if __name__ == "__main__":
     try: 
-        with open("missing.txt", "r", encoding="utf-8") as file:
+        with open("departments.txt", "r", encoding="utf-8") as file:
             content = file.read()
         labels_list = content.splitlines()
         print(count_labels(labels_list))
